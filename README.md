@@ -1,5 +1,7 @@
 # Metric Atlas · Codex Skill
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
+
 将 CSV 或 JSON 变成可交互的单文件 HTML 数据面板。支持键盘翻页、触摸切换、动画曲线、码表读数、热力图、分布分析和数据导出。
 
 ## 使用
