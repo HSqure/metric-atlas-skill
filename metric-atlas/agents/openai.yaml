@@ -1,0 +1,4 @@
+interface:
+  display_name: "Metric Atlas"
+  short_description: "把测量、版本对比或 CSV 做成可翻页的交互式离线数据面板"
+  default_prompt: "用 $metric-atlas 把现有数据做成可翻页的离线交互面板，保留单位、来源和导出功能。"
